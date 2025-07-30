@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+- family-names: "Morgoulis"
+  given-names: "Daria"
+title: "4D Semantic Coupling: Mathematical Framework for Measuring Cognitive Complexity in AI Dialogue"
+version: 1.0.0
+doi: 10.5281/zenodo.XXXXXXX
+date-released: 2025-07-30
+url: "https://github.com/yourusername/4d-semantic-coupling"
+repository-code: "https://github.com/yourusername/4d-semantic-coupling"
+license: MIT
+keywords:
+  - "artificial intelligence"
+  - "semantic analysis"
+  - "cognitive complexity"
+  - "dialogue evaluation"
+  - "fractal analysis"
+  - "information theory"
+abstract: >-
+  This software implements a novel four-dimensional mathematical framework
+  for measuring cognitive complexity in conversational AI systems. The
+  framework introduces three operational metrics: Semantic Curvature (Δκ),
+  Fractal Similarity Score (α), and Entropy Shift (ΔH), validated across
+  multiple AI platforms with rigorous statistical analysis.
